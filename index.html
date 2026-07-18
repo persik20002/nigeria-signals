@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FastSignals</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Стили для карточки с флагом Нигерии */
+    .flag-card-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 15px 0;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .flag-icon {
+        width: 30px;
+        height: 20px;
+        border-radius: 3px;
+        /* Цвета флага Нигерии: Зеленый, Белый, Зеленый (вертикально) */
+        background: linear-gradient(to right, #008751 33%, #FFFFFF 33%, #FFFFFF 66%, #008751 66%);
+        border: 1px solid rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <h2 class="main-title">Fast Signals</h2>
+      
+      <div class="flag-card-header">
+        <div class="flag-icon"></div>
+        <span style="font-weight: 600; color: #fff;">Nigeria Region</span>
+      </div>
+
+      <div class="badges">
+        <span class="badge safe">🔒 Safe</span>
+        <span class="badge guarantee">✅ Guarantee</span>
+        <span class="badge ai">⭐ Based on AI</span>
+      </div>
+
+      <div class="game-selection">
+        <h3>🎮 Game Selection</h3>
+        <div class="games">
+          <button class="game-btn active" data-game="aviator">✈️ Aviator</button>
+          <button class="game-btn" data-game="mines">💎 Mines</button>
+          <button class="game-btn" data-game="penalty">⚽ Penalty</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Account ID</label>
+        <input type="text" placeholder="Example: 1750000000" id="accountId" value="" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+      </div>
+
+      <button class="start-btn" id="startBtn">Start</button>
+      
+      <div id="progressContainer" class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <button class="deposit-btn" id="depositBtn">💰 Make a deposit</button>
+
+      <div id="result" class="result"></div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
